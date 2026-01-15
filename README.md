@@ -5,7 +5,7 @@
 🌱 I’m currently learning NLP, especially focusing on large language models.
 
 
-📫 How to reach me: zhenjiaoucd.at.gmail.com
+📫 How to reach me: zhenjiao.du@ucd.ie
 
 
 😄 Pronouns: He/Him/His
