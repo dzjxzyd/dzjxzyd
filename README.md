@@ -13,6 +13,3 @@ We build language models, databases and web tools to help researchers decide whi
 - **Biomanufacturing** — We use Bayesian optimisation to select experimental conditions for fermentation and other bioprocesses.
 
 I’m interested in collaborating with experimental researchers in food chemistry, food microbiology, nutrition and biochemistry. If you have a dataset or an experiment in mind, [get in touch](mailto:zhenjiao.du@ucd.ie).
-
-[![Zhenjiao's github stats](https://github-readme-stats.vercel.app/api?username=dzjxzyd&show_icons=true)](https://github.com/lileipisces/github-readme-stats)
-
