@@ -1,6 +1,6 @@
 ## Hi, I’m Zhenjiao Du 👋
 
-I’m an **Assistant Professor and Ad Astra Fellow** in the School of Biosystems and Food Engineering at University College Dublin. I lead the [AI4FH Lab](https://dzjxzyd.github.io/ai4fh-lab/) (Artificial Intelligence for Food and Health).
+I’m an **Assistant Professor and Ad Astra Fellow** in the [School of Biosystems and Food Engineering](https://www.ucd.ie/biosystems/) at [University College Dublin](https://www.ucd.ie/). I lead the [AI4FH Lab](https://dzjxzyd.github.io/ai4fh-lab/) (Artificial Intelligence for Food and Health).
 
 [UCD profile](https://people.ucd.ie/zhenjiao.du) · [Google Scholar](https://scholar.google.com/citations?user=JSRi5xEAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-8492-4328) · [Email](mailto:zhenjiao.du@ucd.ie)
 
